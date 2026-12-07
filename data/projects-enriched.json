@@ -55,8 +55,8 @@
         "stemming"
       ]
     },
-    "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:44.481Z"
+    "activityStatus": "maintained",
+    "lastSyncedAt": "2026-12-07T14:54:46.560Z"
   },
   {
     "id": "arabert",
@@ -106,7 +106,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:44.481Z"
+    "lastSyncedAt": "2026-12-07T14:54:46.560Z"
   },
   {
     "id": "pyarabic",
@@ -153,7 +153,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:44.481Z"
+    "lastSyncedAt": "2026-12-07T14:54:46.560Z"
   },
   {
     "id": "mishkal",
@@ -198,7 +198,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:44.882Z"
+    "lastSyncedAt": "2026-12-07T14:54:46.960Z"
   },
   {
     "id": "shakkala",
@@ -244,7 +244,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:44.882Z"
+    "lastSyncedAt": "2026-12-07T14:54:46.960Z"
   },
   {
     "id": "qalsadi",
@@ -283,7 +283,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:44.882Z"
+    "lastSyncedAt": "2026-12-07T14:54:46.960Z"
   },
   {
     "id": "amiri-font",
@@ -333,7 +333,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:45.283Z"
+    "lastSyncedAt": "2026-12-07T14:54:47.361Z"
   },
   {
     "id": "arabic-reshaper",
@@ -380,7 +380,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:45.283Z"
+    "lastSyncedAt": "2026-12-07T14:54:47.361Z"
   },
   {
     "id": "marbert",
@@ -437,7 +437,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:45.283Z"
+    "lastSyncedAt": "2026-12-07T14:54:47.361Z"
   },
   {
     "id": "audar-asr",
@@ -489,7 +489,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:45.684Z"
+    "lastSyncedAt": "2026-12-07T14:54:47.762Z"
   },
   {
     "id": "ar-php",
@@ -544,7 +544,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:45.684Z"
+    "lastSyncedAt": "2026-12-07T14:54:47.762Z"
   },
   {
     "id": "arabic-stop-words",
@@ -588,7 +588,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:45.684Z"
+    "lastSyncedAt": "2026-12-07T14:54:47.762Z"
   },
   {
     "id": "masader",
@@ -634,7 +634,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:46.084Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.162Z"
   },
   {
     "id": "maidaly-arabic-ocr",
@@ -671,7 +671,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:46.084Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.162Z"
   },
   {
     "id": "husseinyoussef-arabic-ocr",
@@ -725,7 +725,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:46.084Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.162Z"
   },
   {
     "id": "pythonation-mistral-arabic-ocr-test",
@@ -759,7 +759,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:46.485Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.563Z"
   },
   {
     "id": "aliftype-reem-kufi",
@@ -808,7 +808,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:46.485Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.563Z"
   },
   {
     "id": "aliftype-aref-ruqaa",
@@ -858,7 +858,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:46.485Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.563Z"
   },
   {
     "id": "aliftype-mada",
@@ -911,7 +911,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:46.886Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.964Z"
   },
   {
     "id": "linuxscout-ayaspell",
@@ -951,7 +951,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:46.886Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.964Z"
   },
   {
     "id": "linuxscout-naftawayh",
@@ -991,7 +991,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:46.886Z"
+    "lastSyncedAt": "2026-12-07T14:54:48.964Z"
   },
   {
     "id": "arbml-tkseem",
@@ -1037,7 +1037,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:47.287Z"
+    "lastSyncedAt": "2026-12-07T14:54:49.364Z"
   },
   {
     "id": "arbml-klaam",
@@ -1083,7 +1083,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:47.287Z"
+    "lastSyncedAt": "2026-12-07T14:54:49.364Z"
   },
   {
     "id": "ubc-nlp-arat5",
@@ -1131,7 +1131,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:47.287Z"
+    "lastSyncedAt": "2026-12-07T14:54:49.364Z"
   },
   {
     "id": "bakrianoo-aravec",
@@ -1176,7 +1176,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:47.687Z"
+    "lastSyncedAt": "2026-12-07T14:54:49.765Z"
   },
   {
     "id": "linuxscout-arramooz",
@@ -1220,7 +1220,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:47.687Z"
+    "lastSyncedAt": "2026-12-07T14:54:49.765Z"
   },
   {
     "id": "aliosm-arabic-text-diacritization",
@@ -1270,7 +1270,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:47.687Z"
+    "lastSyncedAt": "2026-12-07T14:54:49.765Z"
   },
   {
     "id": "nainiayoub-moroccan-darija-datasets",
@@ -1315,7 +1315,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.088Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.166Z"
   },
   {
     "id": "aub-mind-arabic-empathetic-chatbot",
@@ -1349,7 +1349,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.088Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.166Z"
   },
   {
     "id": "magedsaeed-farasapy",
@@ -1403,7 +1403,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.088Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.166Z"
   },
   {
     "id": "linuxscout-tashaphyne",
@@ -1447,7 +1447,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.489Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.567Z"
   },
   {
     "id": "aliosm-shakkelha",
@@ -1496,7 +1496,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.489Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.567Z"
   },
   {
     "id": "qutuf-qutuf",
@@ -1558,7 +1558,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.489Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.567Z"
   },
   {
     "id": "mohabmes-arabycia",
@@ -1599,7 +1599,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.889Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.967Z"
   },
   {
     "id": "ahr-ocr2024-arabic-handwriting-recognition",
@@ -1636,7 +1636,7 @@
       "topics": []
     },
     "activityStatus": "archived",
-    "lastSyncedAt": "2026-11-30T15:03:48.889Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.967Z"
   },
   {
     "id": "camel-lab-arafix-ocr",
@@ -1681,7 +1681,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:48.889Z"
+    "lastSyncedAt": "2026-12-07T14:54:50.967Z"
   },
   {
     "id": "manshar-manshar",
@@ -1726,7 +1726,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:49.290Z"
+    "lastSyncedAt": "2026-12-07T14:54:51.368Z"
   },
   {
     "id": "arbml-qawafi",
@@ -1774,7 +1774,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:49.290Z"
+    "lastSyncedAt": "2026-12-07T14:54:51.368Z"
   },
   {
     "id": "alifcommunity-alif5",
@@ -1817,7 +1817,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:49.290Z"
+    "lastSyncedAt": "2026-12-07T14:54:51.368Z"
   },
   {
     "id": "aliftype-qahiri",
@@ -1866,7 +1866,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:49.691Z"
+    "lastSyncedAt": "2026-12-07T14:54:51.768Z"
   },
   {
     "id": "arbml-calliar",
@@ -1913,7 +1913,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:49.691Z"
+    "lastSyncedAt": "2026-12-07T14:54:51.768Z"
   },
   {
     "id": "swivid-habibi-tts",
@@ -1957,7 +1957,7 @@
       "topics": []
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:49.691Z"
+    "lastSyncedAt": "2026-12-07T14:54:51.768Z"
   },
   {
     "id": "linuxscout-qutrub",
@@ -2002,7 +2002,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.091Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.169Z"
   },
   {
     "id": "arbml-tnkeeh",
@@ -2048,7 +2048,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.091Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.169Z"
   },
   {
     "id": "nipponjo-tts-arabic-pytorch",
@@ -2105,7 +2105,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:50.091Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.169Z"
   },
   {
     "id": "alisafaya-arabic-bert",
@@ -2153,7 +2153,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.492Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.570Z"
   },
   {
     "id": "yoosif0-arabic-tacotron-tts",
@@ -2194,7 +2194,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.492Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.570Z"
   },
   {
     "id": "linuxscout-festival-tts-arabic-voices",
@@ -2235,7 +2235,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.492Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.570Z"
   },
   {
     "id": "ubc-nlp-turjuman",
@@ -2295,7 +2295,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.893Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.970Z"
   },
   {
     "id": "camel-lab-camelbert",
@@ -2340,7 +2340,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.893Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.970Z"
   },
   {
     "id": "mbzuai-oryx-ain",
@@ -2390,7 +2390,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:50.893Z"
+    "lastSyncedAt": "2026-12-07T14:54:52.970Z"
   },
   {
     "id": "sinalab-arabicner",
@@ -2431,7 +2431,7 @@
       "topics": []
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:51.293Z"
+    "lastSyncedAt": "2026-12-07T14:54:53.371Z"
   },
   {
     "id": "mawdoo3-multi-dialect-arabic-bert",
@@ -2475,7 +2475,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:51.293Z"
+    "lastSyncedAt": "2026-12-07T14:54:53.371Z"
   },
   {
     "id": "arbml-arbml",
@@ -2522,7 +2522,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:51.293Z"
+    "lastSyncedAt": "2026-12-07T14:54:53.371Z"
   },
   {
     "id": "arbml-ashaar",
@@ -2559,7 +2559,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:51.694Z"
+    "lastSyncedAt": "2026-12-07T14:54:53.772Z"
   },
   {
     "id": "noorbayan-tanqeeh",
@@ -2597,7 +2597,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:51.694Z"
+    "lastSyncedAt": "2026-12-07T14:54:53.772Z"
   },
   {
     "id": "bassem-i-arabic-english-subtitling",
@@ -2631,7 +2631,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:51.694Z"
+    "lastSyncedAt": "2026-12-07T14:54:53.772Z"
   },
   {
     "id": "assem-ch-arabicstemmer",
@@ -2681,7 +2681,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:52.095Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.172Z"
   },
   {
     "id": "camel-lab-arabic-gec",
@@ -2734,7 +2734,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:52.095Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.172Z"
   },
   {
     "id": "camel-lab-camel-morph",
@@ -2775,7 +2775,7 @@
       "topics": []
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:52.095Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.172Z"
   },
   {
     "id": "konash-arabic-support-unity",
@@ -2813,7 +2813,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:52.495Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.573Z"
   },
   {
     "id": "abjadai-catt",
@@ -2854,7 +2854,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:52.495Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.573Z"
   },
   {
     "id": "mush42-libtashkeel",
@@ -2901,7 +2901,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:52.495Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.573Z"
   },
   {
     "id": "kariminf-jslingua",
@@ -2966,7 +2966,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:52.896Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.975Z"
   },
   {
     "id": "otakar-smrz-elixir-fm",
@@ -3000,7 +3000,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:52.896Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.975Z"
   },
   {
     "id": "anwarvic-arabic-tashkeela-model",
@@ -3045,7 +3045,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:52.896Z"
+    "lastSyncedAt": "2026-12-07T14:54:54.975Z"
   },
   {
     "id": "abdullahdiaa-garabic",
@@ -3099,7 +3099,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:53.296Z"
+    "lastSyncedAt": "2026-12-07T14:54:55.376Z"
   },
   {
     "id": "aliftype-raqq",
@@ -3147,7 +3147,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:53.296Z"
+    "lastSyncedAt": "2026-12-07T14:54:55.376Z"
   },
   {
     "id": "aliftype-rana-kufi",
@@ -3196,7 +3196,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:53.296Z"
+    "lastSyncedAt": "2026-12-07T14:54:55.376Z"
   },
   {
     "id": "aliftype-amiri-typewriter",
@@ -3244,7 +3244,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:53.696Z"
+    "lastSyncedAt": "2026-12-07T14:54:55.776Z"
   },
   {
     "id": "emran-alhaddad-saudi-riyal-font",
@@ -3298,7 +3298,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:53.696Z"
+    "lastSyncedAt": "2026-12-07T14:54:55.776Z"
   },
   {
     "id": "basshelal-wudooh",
@@ -3352,7 +3352,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:53.696Z"
+    "lastSyncedAt": "2026-12-07T14:54:55.776Z"
   },
   {
     "id": "linuxscout-adawat",
@@ -3393,7 +3393,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:54.097Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.177Z"
   },
   {
     "id": "alsaydi-sarf",
@@ -3441,7 +3441,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:54.097Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.177Z"
   },
   {
     "id": "linuxscout-yaraspell",
@@ -3482,7 +3482,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:54.097Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.177Z"
   },
   {
     "id": "motazsaad-comparable-text-miner",
@@ -3532,7 +3532,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:54.498Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.578Z"
   },
   {
     "id": "disooqi-arabicprocessingcog",
@@ -3581,7 +3581,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:54.498Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.578Z"
   },
   {
     "id": "omaralalwi-gpdf",
@@ -3647,7 +3647,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:54.498Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.578Z"
   },
   {
     "id": "simplyahmazing-noor",
@@ -3681,7 +3681,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:54.898Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.978Z"
   },
   {
     "id": "alifcommunity-alif",
@@ -3725,7 +3725,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:54.898Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.978Z"
   },
   {
     "id": "arbml-cidar",
@@ -3766,7 +3766,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:54.898Z"
+    "lastSyncedAt": "2026-12-07T14:54:56.978Z"
   },
   {
     "id": "jamalamch-arabic-words-sentences",
@@ -3807,7 +3807,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:55.299Z"
+    "lastSyncedAt": "2026-12-07T14:54:57.379Z"
   },
   {
     "id": "mbzuai-oryx-camel-bench",
@@ -3857,7 +3857,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:55.299Z"
+    "lastSyncedAt": "2026-12-07T14:54:57.379Z"
   },
   {
     "id": "iabufarha-isarcasmeval",
@@ -3904,7 +3904,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:55.299Z"
+    "lastSyncedAt": "2026-12-07T14:54:57.379Z"
   },
   {
     "id": "wizsk-arabic-lexicons",
@@ -3952,7 +3952,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:55.699Z"
+    "lastSyncedAt": "2026-12-07T14:54:57.780Z"
   },
   {
     "id": "ubc-nlp-peacock",
@@ -3984,7 +3984,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:55.700Z"
+    "lastSyncedAt": "2026-12-07T14:54:57.780Z"
   },
   {
     "id": "huzaifa-x-whisper-small-openai-finetuned-on-arabic-language",
@@ -4022,7 +4022,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:55.700Z"
+    "lastSyncedAt": "2026-12-07T14:54:57.780Z"
   },
   {
     "id": "runehol-kindlearadict",
@@ -4060,7 +4060,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:56.100Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.180Z"
   },
   {
     "id": "arbml-bayanat",
@@ -4107,7 +4107,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:56.100Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.180Z"
   },
   {
     "id": "mbzuai-oryx-kitab-bench",
@@ -4158,7 +4158,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:56.100Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.180Z"
   },
   {
     "id": "mbzuai-oryx-bimedix2",
@@ -4202,7 +4202,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:56.501Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.581Z"
   },
   {
     "id": "h9-tec-manazir-ocr",
@@ -4240,7 +4240,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:56.501Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.581Z"
   },
   {
     "id": "kareem-emad-arabic-ocr",
@@ -4285,7 +4285,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:56.501Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.581Z"
   },
   {
     "id": "misraj-ai-qalam",
@@ -4326,7 +4326,7 @@
       "topics": []
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:56.901Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.982Z"
   },
   {
     "id": "nguptahq-arabic-handwritten-text-image-recognition",
@@ -4369,7 +4369,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:56.901Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.982Z"
   },
   {
     "id": "muzammilpervaiz-arabic-handwritten-ocr",
@@ -4401,7 +4401,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:56.901Z"
+    "lastSyncedAt": "2026-12-07T14:54:58.982Z"
   },
   {
     "id": "mohamedwael-basicarabicocr",
@@ -4447,7 +4447,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:57.301Z"
+    "lastSyncedAt": "2026-12-07T14:54:59.382Z"
   },
   {
     "id": "jordanopensource-arabic-ocr-studygroup",
@@ -4488,7 +4488,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:57.301Z"
+    "lastSyncedAt": "2026-12-07T14:54:59.382Z"
   },
   {
     "id": "zaakki-ahamed-arabic-ocr-from-pdf",
@@ -4530,7 +4530,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:57.301Z"
+    "lastSyncedAt": "2026-12-07T14:54:59.382Z"
   },
   {
     "id": "hedrax-invizo-ocr",
@@ -4585,7 +4585,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:57.702Z"
+    "lastSyncedAt": "2026-12-07T14:54:59.783Z"
   },
   {
     "id": "omarsamirz-arabic-ocr-tesseract",
@@ -4638,7 +4638,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:57.702Z"
+    "lastSyncedAt": "2026-12-07T14:54:59.783Z"
   },
   {
     "id": "mohamedbassel24-ocr-for-arabic-scripts",
@@ -4675,7 +4675,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:57.702Z"
+    "lastSyncedAt": "2026-12-07T14:54:59.783Z"
   },
   {
     "id": "yayaiu6-trocr-arabic",
@@ -4716,7 +4716,7 @@
       "topics": []
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:58.102Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.184Z"
   },
   {
     "id": "kabikaj-jabalin",
@@ -4757,7 +4757,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.103Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.184Z"
   },
   {
     "id": "linuxscout-festival-arabic",
@@ -4798,7 +4798,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.103Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.184Z"
   },
   {
     "id": "rn0x-farraghli",
@@ -4852,7 +4852,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.503Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.584Z"
   },
   {
     "id": "mdanok-arajs",
@@ -4899,7 +4899,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.503Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.584Z"
   },
   {
     "id": "rabraghib-darijascript",
@@ -4943,7 +4943,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.503Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.584Z"
   },
   {
     "id": "01walid-goarabic",
@@ -4992,7 +4992,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.904Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.985Z"
   },
   {
     "id": "nuqayah-kitab-font",
@@ -5035,7 +5035,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.904Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.985Z"
   },
   {
     "id": "louy-javascript-arabic-reshaper",
@@ -5079,7 +5079,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:58.904Z"
+    "lastSyncedAt": "2026-12-07T14:55:00.985Z"
   },
   {
     "id": "aliftype-anti",
@@ -5127,7 +5127,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:03:59.304Z"
+    "lastSyncedAt": "2026-12-07T14:55:01.385Z"
   },
   {
     "id": "aliftype-astrolabe",
@@ -5176,7 +5176,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:03:59.304Z"
+    "lastSyncedAt": "2026-12-07T14:55:01.386Z"
   },
   {
     "id": "linuxscout-yarob",
@@ -5217,7 +5217,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:59.304Z"
+    "lastSyncedAt": "2026-12-07T14:55:01.386Z"
   },
   {
     "id": "linuxscout-ghalatawi",
@@ -5261,7 +5261,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:59.705Z"
+    "lastSyncedAt": "2026-12-07T14:55:01.787Z"
   },
   {
     "id": "linuxscout-fareh",
@@ -5302,7 +5302,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:59.705Z"
+    "lastSyncedAt": "2026-12-07T14:55:01.787Z"
   },
   {
     "id": "yalang-ya",
@@ -5347,7 +5347,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:03:59.705Z"
+    "lastSyncedAt": "2026-12-07T14:55:01.787Z"
   },
   {
     "id": "albari54-alif",
@@ -5387,7 +5387,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.106Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.188Z"
   },
   {
     "id": "linuxscout-mishtar",
@@ -5435,7 +5435,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.106Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.188Z"
   },
   {
     "id": "msarhan-lucene-arabic-analyzer",
@@ -5478,7 +5478,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:04:00.106Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.188Z"
   },
   {
     "id": "ejtaal-jsastem",
@@ -5515,7 +5515,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.506Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.588Z"
   },
   {
     "id": "seen-arabic-services",
@@ -5568,7 +5568,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.506Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.589Z"
   },
   {
     "id": "hamza5-multilevel-diacritizer",
@@ -5611,7 +5611,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.506Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.589Z"
   },
   {
     "id": "motazsaad-khoja-stemmer",
@@ -5660,7 +5660,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.907Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.989Z"
   },
   {
     "id": "motazsaad-arabic-light-stemmer",
@@ -5709,7 +5709,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.907Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.989Z"
   },
   {
     "id": "omar-al-sharif-meshakkelaty",
@@ -5746,7 +5746,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:00.907Z"
+    "lastSyncedAt": "2026-12-07T14:55:02.989Z"
   },
   {
     "id": "nipponjo-arabic-vocalization",
@@ -5792,7 +5792,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:01.308Z"
+    "lastSyncedAt": "2026-12-07T14:55:03.390Z"
   },
   {
     "id": "troboto-maha",
@@ -5841,7 +5841,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:01.308Z"
+    "lastSyncedAt": "2026-12-07T14:55:03.390Z"
   },
   {
     "id": "husseinmozannar-soqal",
@@ -5891,7 +5891,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:01.308Z"
+    "lastSyncedAt": "2026-12-07T14:55:03.390Z"
   },
   {
     "id": "motazsaad-process-arabic-text",
@@ -5936,7 +5936,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:01.708Z"
+    "lastSyncedAt": "2026-12-07T14:55:03.790Z"
   },
   {
     "id": "iamaziz-ar-embeddings",
@@ -5986,7 +5986,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:01.708Z"
+    "lastSyncedAt": "2026-12-07T14:55:03.790Z"
   },
   {
     "id": "saidziani-arabic-news-classification",
@@ -6032,7 +6032,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:01.708Z"
+    "lastSyncedAt": "2026-12-07T14:55:03.790Z"
   },
   {
     "id": "adhaamehab-textblob-ar",
@@ -6086,7 +6086,7 @@
       ]
     },
     "activityStatus": "archived",
-    "lastSyncedAt": "2026-11-30T15:04:02.109Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.191Z"
   },
   {
     "id": "mbzuai-oryx-arb",
@@ -6133,7 +6133,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.109Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.191Z"
   },
   {
     "id": "qcri-arabic-speech-code-switching",
@@ -6183,7 +6183,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.109Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.191Z"
   },
   {
     "id": "linuxscout-arramooz-pysqlite",
@@ -6224,7 +6224,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.509Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.591Z"
   },
   {
     "id": "camel-lab-arabic-frequency-lists",
@@ -6267,7 +6267,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.510Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.591Z"
   },
   {
     "id": "ubc-nlp-ara-emotion",
@@ -6312,7 +6312,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.510Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.591Z"
   },
   {
     "id": "ojuba-org-arabic-ml-data",
@@ -6349,7 +6349,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.910Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.992Z"
   },
   {
     "id": "ubc-nlp-orca",
@@ -6390,7 +6390,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.910Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.992Z"
   },
   {
     "id": "linuxscout-aghlat",
@@ -6431,7 +6431,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:02.910Z"
+    "lastSyncedAt": "2026-12-07T14:55:04.992Z"
   },
   {
     "id": "alhazen-arabic-ocr",
@@ -6467,7 +6467,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:03.311Z"
+    "lastSyncedAt": "2026-12-07T14:55:05.393Z"
   },
   {
     "id": "openiti-arabic-script-ocr-models",
@@ -6502,7 +6502,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:03.311Z"
+    "lastSyncedAt": "2026-12-07T14:55:05.393Z"
   },
   {
     "id": "arabic-pdf-chat",
@@ -6553,7 +6553,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:03.311Z"
+    "lastSyncedAt": "2026-12-07T14:55:05.393Z"
   },
   {
     "id": "craneset-arabic-ocr-data",
@@ -6601,7 +6601,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:03.711Z"
+    "lastSyncedAt": "2026-12-07T14:55:05.793Z"
   },
   {
     "id": "glass-hud-arabic-translator",
@@ -6660,7 +6660,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:03.712Z"
+    "lastSyncedAt": "2026-12-07T14:55:05.793Z"
   },
   {
     "id": "mirza-arabic-font",
@@ -6700,7 +6700,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:03.712Z"
+    "lastSyncedAt": "2026-12-07T14:55:05.793Z"
   },
   {
     "id": "sahl-naskh-font",
@@ -6739,7 +6739,7 @@
       "topics": []
     },
     "activityStatus": "archived",
-    "lastSyncedAt": "2026-11-30T15:04:04.112Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.194Z"
   },
   {
     "id": "midad-arabic-ereader",
@@ -6791,7 +6791,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:04.112Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.194Z"
   },
   {
     "id": "scheherazade-new-font",
@@ -6834,7 +6834,7 @@
       "topics": []
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:04.112Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.194Z"
   },
   {
     "id": "huruf-arabic-extension",
@@ -6874,7 +6874,7 @@
       ]
     },
     "activityStatus": "archived",
-    "lastSyncedAt": "2026-11-30T15:04:04.513Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.595Z"
   },
   {
     "id": "raqim-kashida-library",
@@ -6920,7 +6920,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:04.513Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.595Z"
   },
   {
     "id": "qutrubi-mobile-app",
@@ -6960,7 +6960,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:04.513Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.595Z"
   },
   {
     "id": "tebyan-text-reshaper",
@@ -6999,7 +6999,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:04.913Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.995Z"
   },
   {
     "id": "arqamar-js",
@@ -7046,7 +7046,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:04.913Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.995Z"
   },
   {
     "id": "narabicwords-converter",
@@ -7093,7 +7093,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:04.913Z"
+    "lastSyncedAt": "2026-12-07T14:55:06.995Z"
   },
   {
     "id": "tafqit-arabic-currency",
@@ -7133,7 +7133,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:05.314Z"
+    "lastSyncedAt": "2026-12-07T14:55:07.396Z"
   },
   {
     "id": "arabic-ala-lc-romanization",
@@ -7172,7 +7172,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:05.314Z"
+    "lastSyncedAt": "2026-12-07T14:55:07.396Z"
   },
   {
     "id": "aranizer-arabic-tokenizer",
@@ -7212,7 +7212,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:05.314Z"
+    "lastSyncedAt": "2026-12-07T14:55:07.396Z"
   },
   {
     "id": "shellshal-arabic-cli-scripts",
@@ -7252,7 +7252,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:05.715Z"
+    "lastSyncedAt": "2026-12-07T14:55:07.796Z"
   },
   {
     "id": "garga-arabic-programming-language",
@@ -7300,7 +7300,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:05.715Z"
+    "lastSyncedAt": "2026-12-07T14:55:07.797Z"
   },
   {
     "id": "arwiki-dump-parser",
@@ -7340,7 +7340,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:05.715Z"
+    "lastSyncedAt": "2026-12-07T14:55:07.797Z"
   },
   {
     "id": "pipeline-diacritizer",
@@ -7386,7 +7386,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.115Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.197Z"
   },
   {
     "id": "deep-diacritization-arabic",
@@ -7433,7 +7433,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.115Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.197Z"
   },
   {
     "id": "tashkeel-remover-regex",
@@ -7469,7 +7469,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.115Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.197Z"
   },
   {
     "id": "lingz-arabic-linguistic-tools",
@@ -7505,7 +7505,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.516Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.598Z"
   },
   {
     "id": "arabic-light-stemming-python",
@@ -7553,7 +7553,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.516Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.598Z"
   },
   {
     "id": "tashkeela2-corpus",
@@ -7592,7 +7592,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.516Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.598Z"
   },
   {
     "id": "miknaaz-morphology-corpus",
@@ -7632,7 +7632,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.917Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.998Z"
   },
   {
     "id": "arabic-vocalizer-onnx",
@@ -7682,7 +7682,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.917Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.998Z"
   },
   {
     "id": "qatara-qcri-tools",
@@ -7718,7 +7718,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:06.917Z"
+    "lastSyncedAt": "2026-12-07T14:55:08.998Z"
   },
   {
     "id": "dialectal-arabic-segmenter-qcri",
@@ -7758,7 +7758,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:07.317Z"
+    "lastSyncedAt": "2026-12-07T14:55:09.398Z"
   },
   {
     "id": "dialectid-e2e-audio",
@@ -7812,7 +7812,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:07.317Z"
+    "lastSyncedAt": "2026-12-07T14:55:09.398Z"
   },
   {
     "id": "arabic-sentiment-analysis-tweets",
@@ -7857,7 +7857,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:04:07.317Z"
+    "lastSyncedAt": "2026-12-07T14:55:09.398Z"
   },
   {
     "id": "arabic-handwritten-recognition-dl",
@@ -7905,7 +7905,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:07.718Z"
+    "lastSyncedAt": "2026-12-07T14:55:09.799Z"
   },
   {
     "id": "arabica-text-mining",
@@ -7949,7 +7949,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:07.718Z"
+    "lastSyncedAt": "2026-12-07T14:55:09.799Z"
   },
   {
     "id": "arabic-ner-anercorp",
@@ -7990,7 +7990,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:07.718Z"
+    "lastSyncedAt": "2026-12-07T14:55:09.799Z"
   },
   {
     "id": "hatmimoha-arabic-ner",
@@ -8030,7 +8030,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:08.119Z"
+    "lastSyncedAt": "2026-12-07T14:55:10.199Z"
   },
   {
     "id": "anwarvic-arabic-speech-recognition",
@@ -8080,7 +8080,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:08.119Z"
+    "lastSyncedAt": "2026-12-07T14:55:10.199Z"
   },
   {
     "id": "qwencleo-egyptian-asr",
@@ -8140,7 +8140,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:08.119Z"
+    "lastSyncedAt": "2026-12-07T14:55:10.199Z"
   },
   {
     "id": "arabic-phonetic-dictionary-generator",
@@ -8185,7 +8185,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:08.519Z"
+    "lastSyncedAt": "2026-12-07T14:55:10.600Z"
   },
   {
     "id": "arz-callhome-corpus",
@@ -8225,7 +8225,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:08.519Z"
+    "lastSyncedAt": "2026-12-07T14:55:10.600Z"
   },
   {
     "id": "arabic-hatespeech-dataset",
@@ -8270,7 +8270,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:08.519Z"
+    "lastSyncedAt": "2026-12-07T14:55:10.600Z"
   },
   {
     "id": "alexandria-dialectal-dataset",
@@ -8313,7 +8313,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:08.920Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.001Z"
   },
   {
     "id": "pearl-multimodal-arabic-dataset",
@@ -8349,7 +8349,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:08.920Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.001Z"
   },
   {
     "id": "rightnow-arabic-llm-corpus",
@@ -8394,7 +8394,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:08.920Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.001Z"
   },
   {
     "id": "baved-arabic-vocal-emotions",
@@ -8429,7 +8429,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:09.321Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.401Z"
   },
   {
     "id": "iraqi-dialect-tts-corpus",
@@ -8473,7 +8473,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:09.321Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.401Z"
   },
   {
     "id": "classical-arabic-ner-corpus",
@@ -8512,7 +8512,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:09.321Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.401Z"
   },
   {
     "id": "nakhlah-js-arabic-learning",
@@ -8568,7 +8568,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:09.721Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.802Z"
   },
   {
     "id": "arabic-neural-root-finder",
@@ -8608,7 +8608,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:09.721Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.802Z"
   },
   {
     "id": "large-arabic-sentiment-resources",
@@ -8644,7 +8644,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:09.721Z"
+    "lastSyncedAt": "2026-12-07T14:55:11.802Z"
   },
   {
     "id": "moment-hijri-plugin",
@@ -8695,7 +8695,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:10.122Z"
+    "lastSyncedAt": "2026-12-07T14:55:12.203Z"
   },
   {
     "id": "libraqm-text-layout",
@@ -8739,7 +8739,7 @@
       "topics": []
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:10.122Z"
+    "lastSyncedAt": "2026-12-07T14:55:12.203Z"
   },
   {
     "id": "fuzzy-arabic-dictionary",
@@ -8775,7 +8775,7 @@
       "topics": []
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:04:10.122Z"
+    "lastSyncedAt": "2026-12-07T14:55:12.203Z"
   },
   {
     "id": "semantic-frontiers-arabicnlp",
@@ -8811,7 +8811,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:10.522Z"
+    "lastSyncedAt": "2026-12-07T14:55:12.603Z"
   },
   {
     "id": "php-number-to-arabic-words",
@@ -8852,7 +8852,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:10.523Z"
+    "lastSyncedAt": "2026-12-07T14:55:12.603Z"
   },
   {
     "id": "arabic-string-helper-js",
@@ -8888,7 +8888,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:10.523Z"
+    "lastSyncedAt": "2026-12-07T14:55:12.603Z"
   },
   {
     "id": "ara-terminal-display-tool",
@@ -8936,7 +8936,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:10.923Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.004Z"
   },
   {
     "id": "labr-arabic-book-reviews-dataset",
@@ -8976,7 +8976,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:10.923Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.004Z"
   },
   {
     "id": "oktob-js-arabizi-transliteration",
@@ -9016,7 +9016,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:10.923Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.004Z"
   },
   {
     "id": "arabic-datetime-laravel",
@@ -9066,7 +9066,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:11.324Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.404Z"
   },
   {
     "id": "arabish-phonetic-transliteration",
@@ -9102,7 +9102,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:11.324Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.405Z"
   },
   {
     "id": "arabterm-technical-dictionary",
@@ -9147,7 +9147,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:11.324Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.405Z"
   },
   {
     "id": "nibras-technical-lexicon",
@@ -9183,7 +9183,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:11.724Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.805Z"
   },
   {
     "id": "tafgeetjs-currency-words",
@@ -9223,7 +9223,7 @@
       "topics": []
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:11.724Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.805Z"
   },
   {
     "id": "alexrutherford-arabic-social-nlp",
@@ -9263,7 +9263,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:11.724Z"
+    "lastSyncedAt": "2026-12-07T14:55:13.805Z"
   },
   {
     "id": "arabic-verb-form-conjugator",
@@ -9303,7 +9303,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.125Z"
+    "lastSyncedAt": "2026-12-07T14:55:14.206Z"
   },
   {
     "id": "dalwadani-hijri-converter",
@@ -9346,7 +9346,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.125Z"
+    "lastSyncedAt": "2026-12-07T14:55:14.206Z"
   },
   {
     "id": "devjustly-english-arabic-dictionary",
@@ -9382,7 +9382,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.125Z"
+    "lastSyncedAt": "2026-12-07T14:55:14.206Z"
   },
   {
     "id": "pyarabicshaping-bindings",
@@ -9422,7 +9422,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.526Z"
+    "lastSyncedAt": "2026-12-07T14:55:14.606Z"
   },
   {
     "id": "arabic-webfonts-wordpress",
@@ -9465,7 +9465,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.526Z"
+    "lastSyncedAt": "2026-12-07T14:55:14.606Z"
   },
   {
     "id": "arabic-number-to-word-qt",
@@ -9501,7 +9501,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.526Z"
+    "lastSyncedAt": "2026-12-07T14:55:14.606Z"
   },
   {
     "id": "aln9-arabic-markup-language",
@@ -9537,7 +9537,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.926Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.007Z"
   },
   {
     "id": "nlp-arabic-ruby-gem",
@@ -9573,7 +9573,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.926Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.007Z"
   },
   {
     "id": "arabic-utils-npm",
@@ -9625,7 +9625,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:12.926Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.007Z"
   },
   {
     "id": "fahm-arabic-learning-extension",
@@ -9668,7 +9668,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:13.328Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.408Z"
   },
   {
     "id": "arabic-coco-captions-dataset",
@@ -9716,7 +9716,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:13.328Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.408Z"
   },
   {
     "id": "darija-open-dataset",
@@ -9761,7 +9761,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:13.328Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.408Z"
   },
   {
     "id": "noorbayan-nazm-poetry-system",
@@ -9796,7 +9796,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:13.729Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.808Z"
   },
   {
     "id": "lfi3a-programming-language",
@@ -9832,7 +9832,7 @@
       "topics": []
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:04:13.729Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.808Z"
   },
   {
     "id": "mtg-arabic-transliterator",
@@ -9868,7 +9868,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:13.729Z"
+    "lastSyncedAt": "2026-12-07T14:55:15.808Z"
   },
   {
     "id": "linuxscout-alyahmor-morphology",
@@ -9912,7 +9912,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:14.129Z"
+    "lastSyncedAt": "2026-12-07T14:55:16.209Z"
   },
   {
     "id": "silma-arabic-tts-system",
@@ -9954,7 +9954,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:14.129Z"
+    "lastSyncedAt": "2026-12-07T14:55:16.209Z"
   },
   {
     "id": "sard-arabic-reader",
@@ -10018,7 +10018,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:14.129Z"
+    "lastSyncedAt": "2026-12-07T14:55:16.209Z"
   },
   {
     "id": "arabic-letter-connector-tool",
@@ -10058,7 +10058,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:14.530Z"
+    "lastSyncedAt": "2026-12-07T14:55:16.610Z"
   },
   {
     "id": "tareq-alomari-arabic-compiler",
@@ -10098,7 +10098,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:14.530Z"
+    "lastSyncedAt": "2026-12-07T14:55:16.610Z"
   },
   {
     "id": "voicetut-egyptian-tts",
@@ -10156,7 +10156,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:14.530Z"
+    "lastSyncedAt": "2026-12-07T14:55:16.610Z"
   },
   {
     "id": "franco-arabic-transliterator-pkg",
@@ -10202,7 +10202,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:14.930Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.010Z"
   },
   {
     "id": "kenton-murray-buckwalter",
@@ -10238,7 +10238,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:14.930Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.010Z"
   },
   {
     "id": "sudanese-arabic-llm-project",
@@ -10285,7 +10285,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:14.930Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.010Z"
   },
   {
     "id": "bodmagh-darija-dataset",
@@ -10332,7 +10332,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:15.331Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.411Z"
   },
   {
     "id": "seen-language-sdk",
@@ -10385,7 +10385,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:15.331Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.411Z"
   },
   {
     "id": "arabic-offensive-social-dataset",
@@ -10425,7 +10425,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:15.331Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.411Z"
   },
   {
     "id": "elokab-arabic-terminal",
@@ -10473,7 +10473,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:15.732Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.811Z"
   },
   {
     "id": "almodhfer-arabic-diacritization",
@@ -10517,7 +10517,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:15.732Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.811Z"
   },
   {
     "id": "arabic-without-dots-keyboard",
@@ -10552,7 +10552,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:15.732Z"
+    "lastSyncedAt": "2026-12-07T14:55:17.811Z"
   },
   {
     "id": "bio-colab-arafix",
@@ -10601,7 +10601,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:16.132Z"
+    "lastSyncedAt": "2026-12-07T14:55:18.212Z"
   },
   {
     "id": "ubc-nlp-aoc-dialect-id",
@@ -10637,7 +10637,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.132Z"
+    "lastSyncedAt": "2026-12-07T14:55:18.212Z"
   },
   {
     "id": "boknilev-seq2seq-diacritization",
@@ -10677,7 +10677,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.132Z"
+    "lastSyncedAt": "2026-12-07T14:55:18.212Z"
   },
   {
     "id": "ubc-nlp-octopus-nlg",
@@ -10726,7 +10726,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.533Z"
+    "lastSyncedAt": "2026-12-07T14:55:18.613Z"
   },
   {
     "id": "owo-madamira-diac-cli",
@@ -10766,7 +10766,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.533Z"
+    "lastSyncedAt": "2026-12-07T14:55:18.613Z"
   },
   {
     "id": "muhammad-abdelsattar-arabic-diacritizer",
@@ -10806,7 +10806,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.533Z"
+    "lastSyncedAt": "2026-12-07T14:55:18.613Z"
   },
   {
     "id": "amrnn90-arabic-stemmer-js",
@@ -10842,7 +10842,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.934Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.013Z"
   },
   {
     "id": "motazsaad-arwiki-extracts",
@@ -10894,7 +10894,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.934Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.013Z"
   },
   {
     "id": "motazsaad-arabic-news-dataset",
@@ -10940,7 +10940,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:16.934Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.013Z"
   },
   {
     "id": "nipponjo-tts-arabic-onnx",
@@ -10993,7 +10993,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:17.334Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.414Z"
   },
   {
     "id": "qalb-lang",
@@ -11032,7 +11032,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:17.334Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.414Z"
   },
   {
     "id": "cairo-font",
@@ -11074,7 +11074,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:17.334Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.414Z"
   },
   {
     "id": "kawkab-mono",
@@ -11115,7 +11115,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:17.735Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.815Z"
   },
   {
     "id": "markdown-arabic",
@@ -11156,7 +11156,7 @@
         "rtl"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:17.735Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.815Z"
   },
   {
     "id": "arabic-poem-generator",
@@ -11195,7 +11195,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:17.735Z"
+    "lastSyncedAt": "2026-12-07T14:55:19.815Z"
   },
   {
     "id": "mr-dictionaries",
@@ -11230,7 +11230,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.135Z"
+    "lastSyncedAt": "2026-12-07T14:55:20.215Z"
   },
   {
     "id": "softvenue-i18n",
@@ -11278,7 +11278,7 @@
         "translation"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.135Z"
+    "lastSyncedAt": "2026-12-07T14:55:20.215Z"
   },
   {
     "id": "arabi-js",
@@ -11316,7 +11316,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.135Z"
+    "lastSyncedAt": "2026-12-07T14:55:20.215Z"
   },
   {
     "id": "aosus-dictionary",
@@ -11359,7 +11359,7 @@
         "translation"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.536Z"
+    "lastSyncedAt": "2026-12-07T14:55:20.616Z"
   },
   {
     "id": "mujallad",
@@ -11398,7 +11398,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.536Z"
+    "lastSyncedAt": "2026-12-07T14:55:20.616Z"
   },
   {
     "id": "arabicner-lucasliu",
@@ -11444,7 +11444,7 @@
         "sequence-labeling"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.536Z"
+    "lastSyncedAt": "2026-12-07T14:55:20.616Z"
   },
   {
     "id": "hard-arabic-dataset",
@@ -11478,7 +11478,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.937Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.017Z"
   },
   {
     "id": "thawab",
@@ -11516,7 +11516,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.937Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.017Z"
   },
   {
     "id": "festival-tts-arabic-voices",
@@ -11551,7 +11551,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:18.937Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.017Z"
   },
   {
     "id": "arabic-mathjax",
@@ -11600,7 +11600,7 @@
         "web"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:19.338Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.417Z"
   },
   {
     "id": "arabic-ner-azzam",
@@ -11635,7 +11635,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:19.338Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.417Z"
   },
   {
     "id": "atkspy",
@@ -11689,7 +11689,7 @@
         "soap-web-services"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:19.338Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.417Z"
   },
   {
     "id": "arabic-word-embeddings-word2vec",
@@ -11732,7 +11732,7 @@
         "word2vec"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:19.738Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.818Z"
   },
   {
     "id": "asrajeh-arabic-tts",
@@ -11775,7 +11775,7 @@
         "tts"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:19.738Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.818Z"
   },
   {
     "id": "arabic-hatespeech-dataset-1",
@@ -11809,7 +11809,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:19.738Z"
+    "lastSyncedAt": "2026-12-07T14:55:21.818Z"
   },
   {
     "id": "osman-readability",
@@ -11847,7 +11847,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.139Z"
+    "lastSyncedAt": "2026-12-07T14:55:22.219Z"
   },
   {
     "id": "arabic-handwriting-matlab",
@@ -11882,7 +11882,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.139Z"
+    "lastSyncedAt": "2026-12-07T14:55:22.219Z"
   },
   {
     "id": "laravel-arabic-numbers-middleware",
@@ -11931,7 +11931,7 @@
         "numbers"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.139Z"
+    "lastSyncedAt": "2026-12-07T14:55:22.219Z"
   },
   {
     "id": "l-hsab-levantine-dataset",
@@ -11965,7 +11965,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.539Z"
+    "lastSyncedAt": "2026-12-07T14:55:22.619Z"
   },
   {
     "id": "labiba-lang",
@@ -12003,7 +12003,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.539Z"
+    "lastSyncedAt": "2026-12-07T14:55:22.619Z"
   },
   {
     "id": "arabic-font-detector",
@@ -12042,7 +12042,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.539Z"
+    "lastSyncedAt": "2026-12-07T14:55:22.619Z"
   },
   {
     "id": "arabizi-transliteration",
@@ -12077,7 +12077,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.940Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.020Z"
   },
   {
     "id": "covid-fakes-dataset",
@@ -12111,7 +12111,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.940Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.020Z"
   },
   {
     "id": "ud-arabic-padt",
@@ -12149,7 +12149,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:20.940Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.020Z"
   },
   {
     "id": "qcri-dialectal-resources",
@@ -12184,7 +12184,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:21.341Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.420Z"
   },
   {
     "id": "nileulex-sentiment-lexicon",
@@ -12218,7 +12218,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:21.341Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.421Z"
   },
   {
     "id": "arabic-virtual-keyboard",
@@ -12255,7 +12255,7 @@
         "arabic"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:21.341Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.421Z"
   },
   {
     "id": "arabic-tech-terminology",
@@ -12290,7 +12290,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:21.741Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.821Z"
   },
   {
     "id": "brad-arabic-dataset",
@@ -12324,7 +12324,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:21.741Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.821Z"
   },
   {
     "id": "kalimat-lang",
@@ -12363,7 +12363,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:21.741Z"
+    "lastSyncedAt": "2026-12-07T14:55:23.821Z"
   },
   {
     "id": "ammoria-lang",
@@ -12398,7 +12398,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.142Z"
+    "lastSyncedAt": "2026-12-07T14:55:24.222Z"
   },
   {
     "id": "ajgt-arabic-twitter-corpus",
@@ -12436,7 +12436,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.142Z"
+    "lastSyncedAt": "2026-12-07T14:55:24.222Z"
   },
   {
     "id": "tead-emotion-dataset",
@@ -12474,7 +12474,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.142Z"
+    "lastSyncedAt": "2026-12-07T14:55:24.222Z"
   },
   {
     "id": "arabic-verbnet",
@@ -12508,7 +12508,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.543Z"
+    "lastSyncedAt": "2026-12-07T14:55:24.623Z"
   },
   {
     "id": "circular-arabic",
@@ -12551,7 +12551,7 @@
         "canvas-element"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.543Z"
+    "lastSyncedAt": "2026-12-07T14:55:24.623Z"
   },
   {
     "id": "nimra-font",
@@ -12596,7 +12596,7 @@
         "typeface"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.543Z"
+    "lastSyncedAt": "2026-12-07T14:55:24.623Z"
   },
   {
     "id": "aracon-verb-conjugator",
@@ -12631,7 +12631,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.943Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.023Z"
   },
   {
     "id": "masc-sentiment-corpus",
@@ -12665,7 +12665,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.943Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.023Z"
   },
   {
     "id": "arabic-satirical-news-dataset",
@@ -12700,7 +12700,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:22.943Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.023Z"
   },
   {
     "id": "vscode-arabic-rtl",
@@ -12739,7 +12739,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:23.344Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.424Z"
   },
   {
     "id": "aqad-arabic-qa-dataset",
@@ -12777,7 +12777,7 @@
         "question-answering"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:23.344Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.424Z"
   },
   {
     "id": "kawarith-crisis-dataset",
@@ -12821,7 +12821,7 @@
         "tweet-ids"
       ]
     },
-    "lastSyncedAt": "2026-11-30T15:04:23.344Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.424Z"
   },
   {
     "id": "adam-morphology",
@@ -12860,7 +12860,7 @@
       "isArchived": false,
       "topics": []
     },
-    "lastSyncedAt": "2026-11-30T15:04:23.745Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.824Z"
   },
   {
     "id": "anees-chatbot",
@@ -12913,7 +12913,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:23.745Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.824Z"
   },
   {
     "id": "silnrsi-font-lateef",
@@ -12957,7 +12957,7 @@
       "topics": []
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:23.745Z"
+    "lastSyncedAt": "2026-12-07T14:55:25.825Z"
   },
   {
     "id": "camel-parser",
@@ -12998,7 +12998,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:24.145Z"
+    "lastSyncedAt": "2026-12-07T14:55:26.225Z"
   },
   {
     "id": "samer-arabic-readability",
@@ -13044,7 +13044,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:24.145Z"
+    "lastSyncedAt": "2026-12-07T14:55:26.225Z"
   },
   {
     "id": "arabica-qa",
@@ -13085,7 +13085,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:24.145Z"
+    "lastSyncedAt": "2026-12-07T14:55:26.225Z"
   },
   {
     "id": "qcri-nahw-benchmark",
@@ -13125,7 +13125,7 @@
       "topics": []
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:04:24.546Z"
+    "lastSyncedAt": "2026-12-07T14:55:26.626Z"
   },
   {
     "id": "diacritization-evaluation",
@@ -13170,7 +13170,7 @@
       "topics": []
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:24.546Z"
+    "lastSyncedAt": "2026-12-07T14:55:26.626Z"
   },
   {
     "id": "pysarf",
@@ -13224,7 +13224,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:04:24.546Z"
+    "lastSyncedAt": "2026-12-07T14:55:26.626Z"
   },
   {
     "id": "arabicgo",
@@ -13274,7 +13274,7 @@
       ]
     },
     "activityStatus": "maintained",
-    "lastSyncedAt": "2026-11-30T15:04:24.946Z"
+    "lastSyncedAt": "2026-12-07T14:55:27.026Z"
   },
   {
     "id": "arabic-romanization-tool",
@@ -13323,7 +13323,7 @@
       ]
     },
     "activityStatus": "inactive",
-    "lastSyncedAt": "2026-11-30T15:04:24.946Z"
+    "lastSyncedAt": "2026-12-07T14:55:27.026Z"
   },
   {
     "id": "arabic-writing-skill-anti-aranjiya",
@@ -13381,7 +13381,7 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-16T12:33:18.455Z"
+    "lastSyncedAt": "2026-12-07T14:55:27.026Z"
   },
   {
     "id": "sultanc",
@@ -13440,6 +13440,6 @@
       ]
     },
     "activityStatus": "active",
-    "lastSyncedAt": "2026-11-30T15:04:24.947Z"
+    "lastSyncedAt": "2026-12-07T14:55:27.427Z"
   }
 ]
