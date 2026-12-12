@@ -13441,5 +13441,59 @@
     },
     "activityStatus": "active",
     "lastSyncedAt": "2026-12-07T14:55:27.427Z"
+  },
+  {
+    "id": "arabic-seo-checker",
+    "repo": "sonoa-agency/arabic-seo-checker",
+    "category": "dev-tools",
+    "title": {
+      "ar": "فحص SEO عربي",
+      "en": "Arabic SEO Checker"
+    },
+    "description": {
+      "ar": "أداة تفحص أساسيات السيو في صفحة عربية واحدة: اتجاه RTL، ربط العربي بالإنجليزي بـ hreflang و x-default، طول العنوان والوصف بالحرف، الكانونيكال، و noindex. بايثون بدون أي مكتبة خارجية، ومعاها نسخة بتشتغل في المتصفح من غير تركيب. مرخّصة MIT.",
+      "en": "A single-page SEO checker for Arabic sites: RTL direction, hreflang/x-default pairing with the English version, Arabic title and description length in characters, canonical and noindex. Python with no external dependencies, plus a browser version that runs without installing anything. MIT licensed."
+    },
+    "homepage": "https://sonoa-agency.github.io/arabic-seo-checker/",
+    "featured": false,
+    "tags": [
+      "arabic",
+      "seo",
+      "rtl",
+      "hreflang",
+      "python",
+      "cli",
+      "seo-tools",
+      "arabic-seo",
+      "bilingual"
+    ],
+    "github": {
+      "owner": "sonoa-agency",
+      "name": "arabic-seo-checker",
+      "url": "https://github.com/sonoa-agency/arabic-seo-checker",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT"
+      },
+      "lastCommitAt": "2026-12-12T12:07:30.850Z",
+      "isArchived": false,
+      "topics": [
+        "arabic",
+        "arabic-seo",
+        "bilingual",
+        "cli",
+        "hreflang",
+        "no-dependencies",
+        "python",
+        "rtl",
+        "seo",
+        "seo-tools"
+      ]
+    },
+    "activityStatus": "active",
+    "lastSyncedAt": "2026-12-12T12:07:30.850Z"
   }
 ]
