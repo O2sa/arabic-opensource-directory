@@ -6572,5 +6572,31 @@
       "arabic-programming-language",
       "arm64"
     ]
+  },
+  {
+    "id": "arabic-seo-checker",
+    "repo": "sonoa-agency/arabic-seo-checker",
+    "category": "dev-tools",
+    "title": {
+      "ar": "فحص SEO عربي",
+      "en": "Arabic SEO Checker"
+    },
+    "description": {
+      "ar": "أداة تفحص أساسيات السيو في صفحة عربية واحدة: اتجاه RTL، ربط العربي بالإنجليزي بـ hreflang و x-default، طول العنوان والوصف بالحرف، الكانونيكال، و noindex. بايثون بدون أي مكتبة خارجية، ومعاها نسخة بتشتغل في المتصفح من غير تركيب. مرخّصة MIT.",
+      "en": "A single-page SEO checker for Arabic sites: RTL direction, hreflang/x-default pairing with the English version, Arabic title and description length in characters, canonical and noindex. Python with no external dependencies, plus a browser version that runs without installing anything. MIT licensed."
+    },
+    "homepage": "https://sonoa-agency.github.io/arabic-seo-checker/",
+    "featured": false,
+    "tags": [
+      "arabic",
+      "seo",
+      "rtl",
+      "hreflang",
+      "python",
+      "cli",
+      "seo-tools",
+      "arabic-seo",
+      "bilingual"
+    ]
   }
 ]
